@@ -1,0 +1,13 @@
+{
+  "name": "notes-management-api",
+  "version": "1.0.0",
+  "description": "Experiment 7 - Notes Management REST API with CRUD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

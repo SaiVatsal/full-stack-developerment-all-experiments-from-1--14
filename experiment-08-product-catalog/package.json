@@ -1,0 +1,8 @@
+{
+  "name": "product-catalog",
+  "version": "1.0.0",
+  "description": "Experiment 8 - Product Catalog with MongoDB and Mongoose",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node server.js" },
+  "dependencies": { "express": "^4.18.2", "mongoose": "^7.6.3", "dotenv": "^16.3.1" }
+}

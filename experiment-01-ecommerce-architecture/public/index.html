@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="E-Commerce Architecture Demo - Full Stack Web Development Experiment 1">
+    <title>ShopDemo — E-Commerce Architecture</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <h1>🛒 ShopDemo</h1>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search products..." aria-label="Search products">
+                <button id="searchBtn" class="btn btn-search">Search</button>
+            </div>
+            <div class="cart-icon" id="cartToggle">
+                🛍️ Cart (<span id="cartCount">0</span>)
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- API Log Panel -->
+        <section class="api-log-section">
+            <h2>📡 API Request Log</h2>
+            <p class="section-desc">Watch HTTP requests and responses in real-time</p>
+            <div id="apiLog" class="api-log">
+                <p class="log-placeholder">Requests will appear here...</p>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section">
+            <div class="section-header">
+                <h2>Products</h2>
+                <button id="addProductBtn" class="btn btn-primary">+ Add Product</button>
+            </div>
+            <div id="productGrid" class="product-grid">
+                <!-- Products rendered dynamically -->
+            </div>
+            <div id="loadingIndicator" class="loading">Loading products...</div>
+        </section>
+
+        <!-- Cart Section -->
+        <section id="cartSection" class="cart-section" style="display:none;">
+            <div class="cart-header">
+                <h2>🛍️ Shopping Cart</h2>
+                <button id="closeCart" class="btn btn-close">&times;</button>
+            </div>
+            <div id="cartItems" class="cart-items">
+                <p class="empty-cart">Cart is empty</p>
+            </div>
+            <div class="cart-total">
+                Total: ₹<span id="cartTotal">0</span>
+            </div>
+        </section>
+
+        <!-- Product Detail Modal -->
+        <div id="productModal" class="modal" style="display:none;">
+            <div class="modal-content">
+                <button class="modal-close" id="closeModal">&times;</button>
+                <div id="modalBody"></div>
+            </div>
+        </div>
+
+        <!-- Add Product Form -->
+        <div id="addProductModal" class="modal" style="display:none;">
+            <div class="modal-content">
+                <button class="modal-close" id="closeAddModal">&times;</button>
+                <h2>Add New Product</h2>
+                <form id="addProductForm">
+                    <div class="form-group">
+                        <label for="prodName">Product Name *</label>
+                        <input type="text" id="prodName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="prodPrice">Price (₹) *</label>
+                        <input type="number" id="prodPrice" min="0" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="prodCategory">Category *</label>
+                        <input type="text" id="prodCategory" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="prodDesc">Description</label>
+                        <textarea id="prodDesc" rows="3"></textarea>
+                    </div>
+                    <div class="form-row">
+                        <button type="submit" class="btn btn-primary">Create Product (POST)</button>
+                        <button type="button" class="btn btn-secondary" id="cancelAdd">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Experiment 1 — Full-Stack E-Commerce Architecture Demo</p>
+            <p>Frontend: HTML/CSS/JS &bull; Backend: Node.js/Express &bull; Database: In-Memory Array</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

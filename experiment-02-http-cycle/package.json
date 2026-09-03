@@ -1,0 +1,13 @@
+{
+  "name": "http-request-response-cycle",
+  "version": "1.0.0",
+  "description": "Experiment 2 - HTTP Request-Response Cycle Demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

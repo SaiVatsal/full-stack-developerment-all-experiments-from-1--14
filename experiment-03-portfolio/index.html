@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio of Vatsal - Full Stack Web Developer and Computer Science Student">
+    <title>Vatsal | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SEMANTIC: <header> for introductory content -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">Vatsal</div>
+            <!-- SEMANTIC: <nav> for navigation links -->
+            <nav class="main-nav">
+                <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SEMANTIC: <main> for the dominant content -->
+    <main>
+
+        <!-- SEMANTIC: <section> for thematic grouping -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="hero-greeting">Hello, I'm</p>
+                    <h1>Vatsal</h1>
+                    <p class="hero-tagline">Computer Science Student &amp; Aspiring Full Stack Developer</p>
+                    <p class="hero-description">
+                        Passionate about building web applications and learning modern technologies.
+                        Currently pursuing my degree in Computer Science.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="about.html" class="btn btn-primary">About Me</a>
+                        <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-section" id="skills">
+            <div class="container">
+                <h2>My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">&#128187;</div>
+                        <h3>HTML5 &amp; CSS3</h3>
+                        <p>Semantic HTML, Flexbox, Grid, responsive design and modern CSS techniques.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">&#9889;</div>
+                        <h3>JavaScript</h3>
+                        <p>DOM manipulation, Fetch API, ES6+, and interactive web applications.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">&#9881;</div>
+                        <h3>Node.js &amp; Express</h3>
+                        <p>Backend development, REST APIs, middleware, and server-side JavaScript.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">&#128451;</div>
+                        <h3>MongoDB</h3>
+                        <p>NoSQL databases, Mongoose ODM, CRUD operations, and data modeling.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">&#9883;</div>
+                        <h3>React</h3>
+                        <p>Component-based UI, state management, hooks, and single-page applications.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">&#128274;</div>
+                        <h3>Git &amp; GitHub</h3>
+                        <p>Version control, branching, collaboration, and repository management.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <h2>My Projects</h2>
+                <!-- CSS GRID is used here for project cards layout -->
+                <div class="projects-grid">
+                    <!-- SEMANTIC: <article> for self-contained content -->
+                    <article class="project-card">
+                        <div class="project-image">&#128722;</div>
+                        <div class="project-info">
+                            <h3>E-Commerce Demo</h3>
+                            <p>A full-stack e-commerce demonstration showcasing frontend-backend architecture with REST APIs.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">Express</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image">&#9745;</div>
+                        <div class="project-info">
+                            <h3>To-Do Manager</h3>
+                            <p>Task management app with Fetch API, DOM manipulation, and LocalStorage persistence.</p>
+                            <div class="project-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Fetch API</span>
+                                <span class="tag">LocalStorage</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image">&#127891;</div>
+                        <div class="project-info">
+                            <h3>Student Management API</h3>
+                            <p>RESTful API for managing student records with full CRUD operations and validation.</p>
+                            <div class="project-tags">
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Express</span>
+                                <span class="tag">REST</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-image">&#127916;</div>
+                        <div class="project-info">
+                            <h3>Movie Collection</h3>
+                            <p>MongoDB-backed movie catalog with search, validation, and persistent storage.</p>
+                            <div class="project-tags">
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Mongoose</span>
+                                <span class="tag">Express</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SEMANTIC: <footer> for footer content -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Vatsal. All rights reserved.</p>
+            <p>Built with Semantic HTML5, CSS Flexbox &amp; Grid</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile navigation toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('nav-open');
+        });
+    </script>
+
+</body>
+</html>

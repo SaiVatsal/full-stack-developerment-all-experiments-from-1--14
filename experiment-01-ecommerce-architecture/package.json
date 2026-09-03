@@ -1,0 +1,13 @@
+{
+  "name": "ecommerce-architecture",
+  "version": "1.0.0",
+  "description": "Experiment 1 - E-Commerce Full-Stack Architecture Demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

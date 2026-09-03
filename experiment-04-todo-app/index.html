@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="To-Do Manager - Demonstrates DOM Manipulation, Fetch API, and Local Storage">
+    <title>To-Do Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>&#9745; To-Do Manager</h1>
+            <p class="subtitle">DOM Manipulation &bull; Fetch API &bull; Local Storage</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Task Input Section -->
+        <section class="input-section" id="inputSection">
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Enter a new task..." aria-label="Task input">
+                <button id="addTaskBtn" class="btn btn-add">Add Task</button>
+            </div>
+            <p id="inputError" class="error-message" style="display:none;">Please enter a task!</p>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section" id="statsSection">
+            <div class="stat-card">
+                <span class="stat-number" id="totalCount">0</span>
+                <span class="stat-label">Total</span>
+            </div>
+            <div class="stat-card stat-completed">
+                <span class="stat-number" id="completedCount">0</span>
+                <span class="stat-label">Completed</span>
+            </div>
+            <div class="stat-card stat-pending">
+                <span class="stat-number" id="pendingCount">0</span>
+                <span class="stat-label">Pending</span>
+            </div>
+        </section>
+
+        <!-- Filter Buttons -->
+        <section class="filter-section" id="filterSection">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+        </section>
+
+        <!-- API Status -->
+        <div id="apiStatus" class="api-status">
+            <span class="loader"></span> Loading tasks from API...
+        </div>
+
+        <!-- Task List -->
+        <section class="task-list" id="taskList">
+            <!-- Tasks are rendered here dynamically using DOM manipulation -->
+        </section>
+
+        <div id="emptyMessage" class="empty-message" style="display:none;">
+            No tasks to display.
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Experiment 4 — DOM, Fetch API &amp; Local Storage Demo</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

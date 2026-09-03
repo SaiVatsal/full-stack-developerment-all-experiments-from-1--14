@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Vatsal - Education, Skills, Interests and Career Objective">
+    <title>About | Vatsal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">Vatsal</div>
+            <nav class="main-nav">
+                <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+                <h1>About Me</h1>
+                <p>Get to know more about my background, education, and aspirations.</p>
+            </div>
+        </section>
+
+        <section class="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <article class="about-card">
+                        <h2>&#128075; Who I Am</h2>
+                        <p>
+                            I am Vatsal, a Computer Science student with a passion for building
+                            meaningful web applications. I enjoy learning new technologies and
+                            solving problems through code. My journey in tech started with curiosity
+                            about how websites work, and it has grown into a pursuit of becoming
+                            a skilled Full Stack Developer.
+                        </p>
+                    </article>
+
+                    <article class="about-card">
+                        <h2>&#127891; Education</h2>
+                        <div class="education-item">
+                            <h3>Bachelor of Technology — Computer Science</h3>
+                            <p class="education-meta">University Name | 2023 – 2027 (Expected)</p>
+                            <p>Coursework: Data Structures, Algorithms, Database Management,
+                               Web Development, Operating Systems, Computer Networks</p>
+                        </div>
+                        <div class="education-item">
+                            <h3>Higher Secondary Education</h3>
+                            <p class="education-meta">School Name | 2021 – 2023</p>
+                            <p>Science stream with Mathematics and Computer Science</p>
+                        </div>
+                    </article>
+
+                    <article class="about-card">
+                        <h2>&#128736; Technical Skills</h2>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <span class="skill-name">HTML5 &amp; CSS3</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">JavaScript</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Node.js &amp; Express</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">React</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 70%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">MongoDB</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 70%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Git &amp; GitHub</span>
+                                <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="about-card">
+                        <h2>&#127775; Interests</h2>
+                        <ul class="interests-list">
+                            <li>Full Stack Web Development</li>
+                            <li>Open Source Contribution</li>
+                            <li>Problem Solving &amp; Competitive Coding</li>
+                            <li>UI/UX Design</li>
+                            <li>Cloud Computing &amp; DevOps</li>
+                            <li>Reading Tech Blogs</li>
+                        </ul>
+                    </article>
+
+                    <article class="about-card full-width">
+                        <h2>&#127919; Career Objective</h2>
+                        <p>
+                            To secure a challenging position as a Full Stack Web Developer where I can
+                            apply my technical skills and knowledge to build impactful web applications.
+                            I aim to continuously learn and grow in the field of software development
+                            while contributing to meaningful projects that solve real-world problems.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Vatsal. All rights reserved.</p>
+            <p>Built with Semantic HTML5, CSS Flexbox &amp; Grid</p>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        navToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('nav-open');
+        });
+    </script>
+
+</body>
+</html>

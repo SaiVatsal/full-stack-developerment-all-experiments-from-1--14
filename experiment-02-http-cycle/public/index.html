@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTTP Request-Response Cycle Demo - Student Information App">
+    <title>Student Information — HTTP Cycle Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>📡 Student Information System</h1>
+            <p>HTTP Request-Response Cycle Demo</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Student Form — Demonstrates POST request -->
+        <section class="form-section">
+            <h2>Add New Student</h2>
+            <form id="studentForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" placeholder="Enter student name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="department">Department *</label>
+                        <input type="text" id="department" placeholder="e.g., Computer Science" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="year">Year</label>
+                        <select id="year">
+                            <option value="1">1st Year</option>
+                            <option value="2">2nd Year</option>
+                            <option value="3" selected>3rd Year</option>
+                            <option value="4">4th Year</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Student (POST Request)</button>
+            </form>
+            <div id="formMessage" class="message" style="display:none;"></div>
+        </section>
+
+        <!-- HTTP Cycle Visualization -->
+        <section class="cycle-section">
+            <h2>HTTP Request-Response Cycle</h2>
+            <div class="cycle-visual">
+                <div class="cycle-step" id="step1">
+                    <span class="step-icon">🖥️</span>
+                    <span class="step-label">Browser</span>
+                </div>
+                <div class="cycle-arrow">→</div>
+                <div class="cycle-step" id="step2">
+                    <span class="step-icon">🌐</span>
+                    <span class="step-label">DNS Lookup</span>
+                </div>
+                <div class="cycle-arrow">→</div>
+                <div class="cycle-step" id="step3">
+                    <span class="step-icon">📡</span>
+                    <span class="step-label">HTTP Request</span>
+                </div>
+                <div class="cycle-arrow">→</div>
+                <div class="cycle-step" id="step4">
+                    <span class="step-icon">⚙️</span>
+                    <span class="step-label">Express Server</span>
+                </div>
+                <div class="cycle-arrow">→</div>
+                <div class="cycle-step" id="step5">
+                    <span class="step-icon">💾</span>
+                    <span class="step-label">Data</span>
+                </div>
+                <div class="cycle-arrow">→</div>
+                <div class="cycle-step" id="step6">
+                    <span class="step-icon">📨</span>
+                    <span class="step-label">HTTP Response</span>
+                </div>
+                <div class="cycle-arrow">→</div>
+                <div class="cycle-step" id="step7">
+                    <span class="step-icon">🖥️</span>
+                    <span class="step-label">Browser Renders</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Request Log -->
+        <section class="log-section">
+            <h2>📋 Request Log</h2>
+            <div id="requestLog" class="request-log">
+                <p class="log-placeholder">Requests will appear here when data is fetched...</p>
+            </div>
+        </section>
+
+        <!-- Student List — Demonstrates GET request -->
+        <section class="list-section">
+            <div class="section-header">
+                <h2>Student List</h2>
+                <button id="refreshBtn" class="btn btn-secondary">🔄 Refresh (GET Request)</button>
+            </div>
+            <div id="studentList" class="student-list">
+                <p class="loading">Loading students...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Experiment 2 — HTTP Request-Response Cycle</p>
+            <p>Frontend: HTML/CSS/JS &bull; Backend: Node.js/Express &bull; Method: GET &amp; POST</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

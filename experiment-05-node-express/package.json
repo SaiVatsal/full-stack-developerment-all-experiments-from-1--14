@@ -1,0 +1,13 @@
+{
+  "name": "student-management-service",
+  "version": "1.0.0",
+  "description": "Experiment 5 - Node.js and Express REST API with Middleware",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
